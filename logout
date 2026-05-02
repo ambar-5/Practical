@@ -1,0 +1,3 @@
+app.post("/logout", (req, res) => {
+  res.json({ message: "Logout successful (delete token on client)" });
+});
